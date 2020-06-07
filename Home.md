@@ -1,1 +1,1 @@
-Welcome to the ouchi wiki!
+[おおうち要望](../おおうち要望)
